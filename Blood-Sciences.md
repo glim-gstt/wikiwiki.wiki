@@ -8,7 +8,7 @@ This is an _introduction in italics_
 
 ## Biochemistry (this is using h2)
 
-# Core Chemistry (this is using h3)
+### Core Chemistry (this is using h3)
 
 This is how to add a table
 
