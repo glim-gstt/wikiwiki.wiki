@@ -1,8 +1,6 @@
 # Introduction (this is using h1)
-***
 
-
-This is an introduction
+This is an _introduction in italics_
 
 
 ![](https://github.com/glim-gstt/wikiwiki/blob/main/BS_media/bs.jpg)
